@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 14, "column": 0}, "map": {"version":3,"sources":["file:///D:/my-wife/my-wife/AI_video_saas/app/page.tsx"],"sourcesContent":["export default function HomePage() {\r\n  return (\r\n    <main className=\"flex min-h-screen flex-col items-center justify-center p-24\">\r\n      <h1 className=\"text-4xl font-bold mb-4\">AI Video SaaS</h1>\r\n      <p className=\"text-lg text-gray-600\">AI-powered video generation platform</p>\r\n    </main>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,6WAAC;QAAK,WAAU;;0BACd,6WAAC;gBAAG,WAAU;0BAA0B;;;;;;0BACxC,6WAAC;gBAAE,WAAU;0BAAwB;;;;;;;;;;;;AAG3C"}}]
+}
